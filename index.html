@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>35 вопросов из Берлина</title>
-<meta name="description" content="Викторина из 35 вопросов на русском, немецком и английском: наука, история, география.">
+<title>35 вопросов</title>
+<meta name="description" content="Викторина из 35 вопросов о науке, истории и географии. Можно отвечать на экране или листать и записывать ответы на бумаге.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%2314233b'/><text x='16' y='22' font-family='Georgia' font-size='17' fill='white' text-anchor='middle'>35</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,16 +13,14 @@
 </head>
 <body>
 <header>
-  <button id="home" class="brand">35</button>
+  <button id="home" class="brand" aria-label="На главную">35</button>
   <nav>
-    <button id="nav-all"></button>
-    <div class="langs" role="group" aria-label="Language">
-      <button data-lang="1">RU</button><button data-lang="0">DE</button><button data-lang="2">EN</button>
-    </div>
+    <button id="answers">Ответы</button>
+    <button id="full">На весь экран</button>
   </nav>
 </header>
 <main id="app" tabindex="-1"></main>
-<noscript>Включите JavaScript, чтобы пройти викторину.</noscript>
+<noscript>Включите JavaScript, чтобы открыть викторину.</noscript>
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>
